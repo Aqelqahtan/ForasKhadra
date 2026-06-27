@@ -1,0 +1,6 @@
+@ForasKhadra.API_HostAddress = http://localhost:5005
+
+GET {{ForasKhadra.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
